@@ -63,7 +63,7 @@ Choose what to move to Trash and confirm. MacMonitor rechecks running processes 
 
 Build from source on a Mac running **macOS 15 or later** with **Xcode and Swift 6**. The build scripts expect Xcode at `/Applications/Xcode.app`. Testing so far has been on Apple silicon.
 
-From a fresh checkout of `vurzumm`, run these commands in the repository root. Quit any running copy of MacMonitor before rebuilding.
+From a fresh checkout of `MacMonitor`, run these commands in the repository root. Quit any running copy of MacMonitor before rebuilding.
 
 ```sh
 Scripts/package.sh
