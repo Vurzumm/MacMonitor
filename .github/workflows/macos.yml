@@ -1,0 +1,21 @@
+name: macOS
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Run unit tests
+        run: Scripts/swift test
+      - name: Build and verify the app
+        run: |
+          Scripts/package.sh
+          unzip -tq dist/MacMonitor.zip

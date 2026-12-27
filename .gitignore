@@ -1,0 +1,25 @@
+.build/
+.swiftpm/
+dist/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.har
+*.trace/
+
+# Local configuration and signing credentials
+.env
+.env.*
+!.env.example
+*.p12
+*.p8
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+
+# Local diagnostics and cleanup reports
+*.xcresult/
+*.pcap
+*.pcapng
+* cleanup review*.md
