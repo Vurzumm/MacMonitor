@@ -2,9 +2,30 @@
 
 By **vurzumm**
 
-**[Download MacMonitor 1.8 for Apple silicon](https://github.com/Vurzumm/MacMonitor/releases/download/v1.8/MacMonitor-1.8-arm64.dmg)** · [Installation guide](#install-macmonitor) · [Release notes and checksum](https://github.com/Vurzumm/MacMonitor/releases/tag/v1.8)
+## Install MacMonitor
 
-Requires macOS 15 or later. No Xcode or Terminal needed. This build is ad hoc signed and has not been notarized by Apple.
+**[Download MacMonitor 1.8 for Apple silicon](https://github.com/Vurzumm/MacMonitor/releases/download/v1.8/MacMonitor-1.8-arm64.dmg)** · [Release notes and checksum](https://github.com/Vurzumm/MacMonitor/releases/tag/v1.8)
+
+Open **Apple menu → About This Mac** and check for an **Apple M-series chip** and **macOS 15 or later**. You don’t need Xcode or Terminal.
+
+1. **Open the download.** In Finder, go to **Downloads** and double-click `MacMonitor-1.8-arm64.dmg`.
+2. **Install the app.** Drag **MacMonitor** onto the **Applications** folder in the window that opens. If you’re updating, quit the old copy first and choose **Replace** when prompted.
+3. **Launch MacMonitor.** After copying finishes, eject **MacMonitor** in the Finder sidebar. Open **Applications** and double-click **MacMonitor**. The live process list starts updating automatically.
+
+This build is ad hoc signed and hasn’t been notarized by Apple.
+
+<details>
+<summary><strong>What if macOS can’t verify the developer?</strong></summary>
+
+This release has no Developer ID signature or Apple notarization. Only proceed if you trust the source and are confident the download is intact. If macOS reports malware or says the app is damaged, stop and do not override the warning.
+
+If you saw an unverified developer warning, dismiss it and open **System Settings → Privacy & Security**. Scroll to **Security**, find the message for **MacMonitor**, choose **Open Anyway** if available and confirm. [Apple’s guide to safely opening apps](https://support.apple.com/en-us/102445) explains the warning and risks.
+
+</details>
+
+Closing the window keeps MacMonitor running in the menu bar. Press **⌘Q** while MacMonitor is active to quit.
+
+## What MacMonitor does
 
 **You quit the meeting app. Why is the microphone still on?**
 
@@ -62,22 +83,6 @@ Choose what to move to Trash and confirm. MacMonitor rechecks running processes 
 | Is a specific process sending data? | Use [Investigate](GUIDE.md#compare-screen-activity-with-network-traffic) to compare its network counters with the timing of screen activity. |
 | How do I watch an app that’s already closed? | Use [Watchlist → Add app](GUIDE.md#get-started) to select it without launching it. |
 | What files did an uninstalled app leave behind? | [Scan for leftovers](GUIDE.md#clean-up-after-an-app-is-already-gone) and review the evidence for each match before moving anything to Trash. |
-
-## Install MacMonitor
-
-**Check your Mac.** Open **Apple menu → About This Mac**. Look for an Apple M-series chip and macOS 15 or later. This download does not support Intel Macs.
-
-1. **[Download the disk image](https://github.com/Vurzumm/MacMonitor/releases/download/v1.8/MacMonitor-1.8-arm64.dmg)** and double-click `MacMonitor-1.8-arm64.dmg` in Downloads.
-2. **Drag MacMonitor onto Applications** in the window that opens. If you’re updating, quit the old copy first and choose **Replace** when prompted.
-3. **Eject MacMonitor** in the Finder sidebar. Open **Applications → MacMonitor**. The process list starts updating automatically.
-
-### If macOS cannot verify the developer
-
-This release has no Developer ID signature or Apple notarization. Only proceed if you trust the source and are confident the download is intact. If macOS reports malware or says the app is damaged, stop and do not override the warning.
-
-If you saw an unverified developer warning, dismiss it and open **System Settings → Privacy & Security**. Scroll to **Security**, find the message for **MacMonitor**, choose **Open Anyway** if available and confirm. [Apple’s guide to safely opening apps](https://support.apple.com/en-us/102445) explains the warning and risks.
-
-Closing the window keeps MacMonitor running in the menu bar. Press **⌘Q** while MacMonitor is active to quit.
 
 ## Start monitoring
 
