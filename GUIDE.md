@@ -1,6 +1,6 @@
 # MacMonitor user guide
 
-[Build and run MacMonitor](README.md#build-and-run) before following these steps. Run Terminal commands from the repository root.
+[Install MacMonitor](README.md#install-macmonitor) to follow the steps below. Optional Terminal examples assume a [source checkout](README.md#build-and-run) and run from the repository root.
 
 - [Get started](#get-started)
 - [Uninstall an app and review its files](#uninstall-an-app-and-review-its-files)
@@ -17,7 +17,7 @@
 
 ## Get started
 
-1. Open `dist/MacMonitor.app`. The **Processes** page starts monitoring immediately. Choose **All** and search by app name or process ID.
+1. Open **Applications → MacMonitor**. The **Processes** page starts monitoring immediately. Choose **All** and search by app name or process ID.
 2. Select **Enable notifications** and approve the macOS prompt if you want system banners. Each banner hides app names. The shield in the menu bar and **Activity** show unread alerts even if Focus silences notifications.
 3. Go to **Processes → Needs review**. Expand any row to see the explanation, developer identity, file location and individual processes. Use the star to watch future launches. **Watchlist → Add app** also works when an app is closed.
 4. Choose **Privacy checks** to review sensitive access, especially **Screen Recording** and **Accessibility** for an assistant that works with other apps. The buttons open System Settings. If a link lands on the main page, go to **Privacy & Security** and select the named item.

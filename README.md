@@ -2,6 +2,10 @@
 
 By **vurzumm**
 
+**[Download MacMonitor 1.8 for Apple silicon](https://github.com/Animus-exe/MacMonitor/releases/download/v1.8/MacMonitor-1.8-arm64.dmg)** · [Installation guide](#install-macmonitor) · [Release notes and checksum](https://github.com/Animus-exe/MacMonitor/releases/tag/v1.8)
+
+Requires macOS 15 or later. No Xcode or Terminal needed. This build is ad hoc signed and has not been notarized by Apple.
+
 **You quit the meeting app. Why is the microphone still on?**
 
 MacMonitor can alert you when a background helper keeps using audio input after the main app quits. When macOS provides enough information, the alert names both the app you recognize and the process responsible. **One click takes you from the event to the expanded app and its helpers** when there’s a single matching app still running.
@@ -59,20 +63,21 @@ Choose what to move to Trash and confirm. MacMonitor rechecks running processes 
 | How do I watch an app that’s already closed? | Use [Watchlist → Add app](GUIDE.md#get-started) to select it without launching it. |
 | What files did an uninstalled app leave behind? | [Scan for leftovers](GUIDE.md#clean-up-after-an-app-is-already-gone) and review the evidence for each match before moving anything to Trash. |
 
-## Build and run
+## Install MacMonitor
 
-Build from source on a Mac running **macOS 15 or later** with **Xcode and Swift 6**. The build scripts expect Xcode at `/Applications/Xcode.app`. Testing so far has been on Apple silicon.
+**Check your Mac.** Open **Apple menu → About This Mac**. Look for an Apple M-series chip and macOS 15 or later. This download does not support Intel Macs.
 
-From a fresh checkout of `MacMonitor`, run these commands in the repository root. Quit any running copy of MacMonitor before rebuilding.
+1. **[Download the disk image](https://github.com/Animus-exe/MacMonitor/releases/download/v1.8/MacMonitor-1.8-arm64.dmg)** and double-click `MacMonitor-1.8-arm64.dmg` in Downloads.
+2. **Drag MacMonitor onto Applications** in the window that opens. If you’re updating, quit the old copy first and choose **Replace** when prompted.
+3. **Eject MacMonitor** in the Finder sidebar. Open **Applications → MacMonitor**. The process list starts updating automatically.
 
-```sh
-Scripts/package.sh
-open dist/MacMonitor.app
-```
+### If macOS cannot verify the developer
 
-The script builds the release executable, generates the icon, verifies the ad hoc signature and creates `dist/MacMonitor.zip`. The ZIP has no Developer ID signature or Apple notarization.
+This release has no Developer ID signature or Apple notarization. Only proceed if you trust the source and are confident the download is intact. If macOS reports malware or says the app is damaged, stop and do not override the warning.
 
-Closing the window leaves the menu bar monitor running. Choose **Quit MacMonitor** or press **⌘Q** to stop it.
+If you saw an unverified developer warning, dismiss it and open **System Settings → Privacy & Security**. Scroll to **Security**, find the message for **MacMonitor**, choose **Open Anyway** if available and confirm. [Apple’s guide to safely opening apps](https://support.apple.com/en-us/102445) explains the warning and risks.
+
+Closing the window keeps MacMonitor running in the menu bar. Press **⌘Q** while MacMonitor is active to quit.
 
 ## Start monitoring
 
@@ -111,6 +116,19 @@ Live monitoring measures traffic without decrypting it. If you have an [exported
 ### Does a warning mean an app is malware?
 
 A warning gives you a reason to investigate. A legitimate sync service can keep running after its window closes. Check the executable path, publisher and observed activity before deciding what to do. MacMonitor does not scan for malware or automatically stop processes.
+
+## Build and run
+
+Build from source on a Mac running **macOS 15 or later** with **Xcode and Swift 6**. The build scripts expect Xcode at `/Applications/Xcode.app`. Testing so far has been on Apple silicon.
+
+From a fresh checkout of `MacMonitor`, run these commands in the repository root. Quit any running copy of MacMonitor before rebuilding.
+
+```sh
+Scripts/package.sh
+open dist/MacMonitor.app
+```
+
+The script builds the release executable, generates the icon, verifies the ad hoc signature and creates `dist/MacMonitor.zip`. The ZIP has no Developer ID signature or Apple notarization.
 
 ## Development and testing
 
