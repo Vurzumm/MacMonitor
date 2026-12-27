@@ -6,24 +6,14 @@ By **vurzumm**
 
 **[Download MacMonitor 1.8 for Apple silicon](https://github.com/Vurzumm/MacMonitor/releases/download/v1.8/MacMonitor-1.8-arm64.dmg)** · [Release notes and checksum](https://github.com/Vurzumm/MacMonitor/releases/tag/v1.8)
 
+> [!WARNING]
+> Download MacMonitor only from [this repository’s official Releases page](https://github.com/Vurzumm/MacMonitor/releases).
+
 Open **Apple menu → About This Mac** and check for an **Apple M-series chip** and **macOS 15 or later**. You don’t need Xcode or Terminal.
 
 1. **Open the download.** In Finder, go to **Downloads** and double-click `MacMonitor-1.8-arm64.dmg`.
 2. **Install the app.** Drag **MacMonitor** onto the **Applications** folder in the window that opens. If you’re updating, quit the old copy first and choose **Replace** when prompted.
 3. **Launch MacMonitor.** After copying finishes, eject **MacMonitor** in the Finder sidebar. Open **Applications** and double-click **MacMonitor**. The live process list starts updating automatically.
-
-This build is ad hoc signed and hasn’t been notarized by Apple.
-
-<details>
-<summary><strong>What if macOS can’t verify the developer?</strong></summary>
-
-This release has no Developer ID signature or Apple notarization. Only proceed if you trust the source and are confident the download is intact. If macOS reports malware or says the app is damaged, stop and do not override the warning.
-
-If you saw an unverified developer warning, dismiss it and open **System Settings → Privacy & Security**. Scroll to **Security**, find the message for **MacMonitor**, choose **Open Anyway** if available and confirm. [Apple’s guide to safely opening apps](https://support.apple.com/en-us/102445) explains the warning and risks.
-
-</details>
-
-Closing the window keeps MacMonitor running in the menu bar. Press **⌘Q** while MacMonitor is active to quit.
 
 ## What MacMonitor does
 
