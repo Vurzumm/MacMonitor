@@ -2,7 +2,7 @@
 
 By **vurzumm**
 
-**[Download MacMonitor 1.8 for Apple silicon](https://github.com/Animus-exe/MacMonitor/releases/download/v1.8/MacMonitor-1.8-arm64.dmg)** · [Installation guide](#install-macmonitor) · [Release notes and checksum](https://github.com/Animus-exe/MacMonitor/releases/tag/v1.8)
+**[Download MacMonitor 1.8 for Apple silicon](https://github.com/Vurzumm/MacMonitor/releases/download/v1.8/MacMonitor-1.8-arm64.dmg)** · [Installation guide](#install-macmonitor) · [Release notes and checksum](https://github.com/Vurzumm/MacMonitor/releases/tag/v1.8)
 
 Requires macOS 15 or later. No Xcode or Terminal needed. This build is ad hoc signed and has not been notarized by Apple.
 
@@ -67,7 +67,7 @@ Choose what to move to Trash and confirm. MacMonitor rechecks running processes 
 
 **Check your Mac.** Open **Apple menu → About This Mac**. Look for an Apple M-series chip and macOS 15 or later. This download does not support Intel Macs.
 
-1. **[Download the disk image](https://github.com/Animus-exe/MacMonitor/releases/download/v1.8/MacMonitor-1.8-arm64.dmg)** and double-click `MacMonitor-1.8-arm64.dmg` in Downloads.
+1. **[Download the disk image](https://github.com/Vurzumm/MacMonitor/releases/download/v1.8/MacMonitor-1.8-arm64.dmg)** and double-click `MacMonitor-1.8-arm64.dmg` in Downloads.
 2. **Drag MacMonitor onto Applications** in the window that opens. If you’re updating, quit the old copy first and choose **Replace** when prompted.
 3. **Eject MacMonitor** in the Finder sidebar. Open **Applications → MacMonitor**. The process list starts updating automatically.
 
